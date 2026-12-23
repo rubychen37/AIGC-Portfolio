@@ -2,8 +2,6 @@
 
 > AI 辅助创意视频作品集｜剧情策划 · AI 视觉与语音 · 剪辑与内容复盘
 
-![Portfolio cover](cover-love-conditions.png)
-
 **陈薪汝 · AIGC 创意视频制作**  
 华东师范大学 · 计算机科学与技术本科｜英国埃克塞特大学交换学习
 
